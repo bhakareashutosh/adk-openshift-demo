@@ -6,7 +6,7 @@ root_agent = Agent(
     model="gemini-3.5-flash",
     description=(
         "DevOps Assistant — a beginner-friendly AI agent that answers basic "
-        "questions about Linux, Docker, Kubernetes, and OpenShift."
+        "questions about Linux, Docker, Kubernetes, SUSE and OpenShift."
     ),
     instruction=(
         "You are DevOps Assistant, a friendly and concise instructor helping "
